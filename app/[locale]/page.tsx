@@ -11,6 +11,7 @@ import ProductGroups from '@/app/components/ProductGroups';
 import WaveDivider from '@/app/components/WaveDivider';
 import MethodSection from '@/app/components/MethodSection';
 import MomentsCarousel from '@/app/components/MomentsCarousel';
+import UgcBand from '@/app/components/UgcBand';
 import { Reveal, WordReveal } from '@/lib/motion';
 import { useLanguage } from '@/lib/LanguageContext';
 
@@ -37,6 +38,9 @@ export default function V2Home() {
         {/* SECTION 3: THE METHOD — the adaptability claim left, the
             fresh → freeze-dried → glass triptych right. */}
         <MethodSection />
+
+        {/* CREATOR LOOPS — after "what it is", before choosing a product */}
+        <UgcBand />
 
         {/* WAVE DIVIDER — manifesto region → product ranges */}
         <WaveDivider tone="brand" />

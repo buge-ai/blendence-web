@@ -1295,6 +1295,15 @@
         "error": "Something went wrong. Please try again."
       }
     },
+    "ugcBand": {
+      "regionLabel": "Creator videos",
+      "eyebrow": "Short moments",
+      "title": "At home, in the bag, at work, at school",
+      "subtitle": "Glimpses of how Blendence is prepared and where it fits in the day.",
+      "tagCollab": "Collaboration",
+      "tagAi": "AI-generated",
+      "videoLabel": "video"
+    },
     "productLayout": {
       "cleanFormulation": "Clean Formulation",
       "noArtificialColors": "No artificial colors",
@@ -2628,6 +2637,15 @@
         "success": "Teşekkürler! Mesajınız başarıyla gönderildi.",
         "error": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
       }
+    },
+    "ugcBand": {
+      "regionLabel": "Creator videoları",
+      "eyebrow": "Kısa kesitler",
+      "title": "Evde, çantada, işte, okulda",
+      "subtitle": "Blendence'ın hazırlanışından ve gün içindeki yerinden kareler.",
+      "tagCollab": "İşbirliği",
+      "tagAi": "Yapay zekâ",
+      "videoLabel": "videosu"
     },
     "productLayout": {
       "cleanFormulation": "Temiz Formülasyon",
