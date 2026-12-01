@@ -7,6 +7,10 @@
  * only while visible; with reduced motion or data-saver only the posters show.
  * The drift pauses under the mouse, or while a finger rests on the band.
  *
+ * "Save video" is kept out of reach: the video ignores the pointer (so right-click
+ * and long-press never target it) and the context menu is off on the band. This
+ * stops casual saving only; anything a browser can play can still be fetched.
+ *
  * The list is repeated so one "set" is wider than the screen, and the set is
  * rendered twice so the translateX(-50%) loop has no seam.
  */
@@ -92,6 +96,7 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                 onPointerUp={() => setHeld(false)}
                 onPointerCancel={() => setHeld(false)}
                 onPointerLeave={() => setHeld(false)}
+                onContextMenu={(e) => e.preventDefault()}
             >
                 <div ref={trackRef} className="ugc-track">
                     {[0, 1].map((copyIndex) =>
@@ -114,6 +119,8 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                                         loop
                                         playsInline
                                         disablePictureInPicture
+                                        disableRemotePlayback
+                                        controlsList="nodownload noremoteplayback"
                                     />
                                     <span className="ugc-tag">{video.tag === 'ai' ? copy.tagAi : copy.tagCollab}</span>
                                     <figcaption>{video.product}</figcaption>
@@ -160,6 +167,10 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                 }
 
                 .ugc-viewport {
+                    /* no long-press callout, selection or drag-out */
+                    -webkit-touch-callout: none;
+                    -webkit-user-select: none;
+                    user-select: none;
                     -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
                     mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
                     padding: 34px 0;
@@ -223,6 +234,7 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                     height: 100%;
                     object-fit: cover;
                     display: block;
+                    pointer-events: none;
                 }
 
                 .ugc-card::after {
