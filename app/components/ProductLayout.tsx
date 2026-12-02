@@ -29,6 +29,8 @@ interface ProductLayoutProps {
         label: string;
         value: string;
     }[];
+    /* Optional section shown right under the hero (e.g. the "how is it prepared?" loops). */
+    howTo?: React.ReactNode;
 }
 
 export default function ProductLayout({
@@ -42,7 +44,8 @@ export default function ProductLayout({
     themeTint,
     features,
     cleanFormulation,
-    specs
+    specs,
+    howTo
 }: ProductLayoutProps) {
     const { t } = useLanguage();
     const reduce = useReducedMotion();
@@ -126,6 +129,8 @@ export default function ProductLayout({
                         </div>
                     </div>
                 </section>
+
+                {howTo}
 
                 {/* FEATURES GRID */}
                 <section className="features-section">

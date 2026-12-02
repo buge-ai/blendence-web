@@ -1295,6 +1295,40 @@
         "error": "Something went wrong. Please try again."
       }
     },
+    "howTo": {
+      "eyebrow": "How to use",
+      "title": "Ready in three steps.",
+      "videoLabel": "video",
+      "steps": [
+        {
+          "title": "Add {product}",
+          "text": "Add {product} to water."
+        },
+        {
+          "title": "Mix",
+          "text": "Shake or stir until blended."
+        },
+        {
+          "title": "Enjoy",
+          "text": "Ready in seconds, whenever it suits your day."
+        }
+      ],
+      "credit": "Footage is taken from videos by content creators we collaborate with.",
+      "products": {
+        "kidgrow": {
+          "name": "KidGrow",
+          "note": "Besides water, it can also go into recipes such as homemade milk desserts, milkshakes, smoothies or milk."
+        },
+        "kidrise": {
+          "name": "KidRise",
+          "note": "Besides water, it can also go into recipes such as homemade milk desserts, milkshakes, smoothies or milk."
+        },
+        "resetBalance": {
+          "name": "Reset Balance",
+          "note": "Besides water, it can also go into recipes such as a smoothie, yogurt or oatmeal."
+        }
+      }
+    },
     "ugcBand": {
       "regionLabel": "Creator videos",
       "eyebrow": "Short moments",
@@ -2636,6 +2670,40 @@
         "submit": "Mesaj Gönder",
         "success": "Teşekkürler! Mesajınız başarıyla gönderildi.",
         "error": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
+      }
+    },
+    "howTo": {
+      "eyebrow": "Kullanım",
+      "title": "Üç adımda hazır.",
+      "videoLabel": "videosu",
+      "steps": [
+        {
+          "title": "{product} ekle",
+          "text": "{product} suya ekleyin."
+        },
+        {
+          "title": "Karıştır",
+          "text": "Çalkalayın ya da karıştırın."
+        },
+        {
+          "title": "İç",
+          "text": "Saniyeler içinde hazır; gününüzün uygun olduğu anda için."
+        }
+      ],
+      "credit": "Görüntüler, işbirliği yaptığımız içerik üreticilerinin videolarından alınmıştır.",
+      "products": {
+        "kidgrow": {
+          "name": "KidGrow'u",
+          "note": "Su dışında ev yapımı sütlü tatlılar, milkshake, smoothie ya da süt gibi tariflere de katılabilir."
+        },
+        "kidrise": {
+          "name": "KidRise'ı",
+          "note": "Su dışında ev yapımı sütlü tatlılar, smoothie, milkshake ya da süt gibi tariflere de katılabilir."
+        },
+        "resetBalance": {
+          "name": "Reset Balance'ı",
+          "note": "Su dışında smoothie, yoğurt ya da yulaf ezmesi gibi tariflere de katılabilir."
+        }
       }
     },
     "ugcBand": {

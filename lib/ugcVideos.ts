@@ -27,3 +27,28 @@ export const UGC_VIDEOS: UgcVideo[] = [
     { name: 'reset-balance-hazirlanis', product: 'Reset Balance', line: 'reset', tag: 'collab' },
     { name: 'kidgrow-oyun', product: 'KidGrow', line: 'stages', tag: 'collab' },
 ];
+
+/* ---- Product pages: "how is it prepared?" ------------------------------------------------ */
+
+export type HowToProduct = 'kidgrow' | 'kidrise' | 'reset-balance';
+
+/** Key of each product in the `howTo.products` translations (name + usage note).
+ *  A product without a note shows none — TeenFocus must NOT suggest milk, kefir etc. */
+export const HOW_TO_COPY_KEY = { kidgrow: 'kidgrow', kidrise: 'kidrise', 'reset-balance': 'resetBalance' } as const;
+
+// Same Blob folder as the band (names are distinct). Never overwrite a file: browsers cache them for a year.
+export const HOW_TO_BASE = UGC_BASE;
+
+/**
+ * Clip "sets" per product (max 3). Set '' is the first video, 'b' the second, 'c' the third.
+ * Every step plays its own list set after set, then starts over; a product with a single set simply loops.
+ */
+export const HOW_TO_SETS: Record<HowToProduct, string[]> = {
+    kidgrow: ['', 'b'],
+    kidrise: [''],
+    'reset-balance': ['', 'b'],
+};
+
+/** For step 1, 2, 3: the clip names to play in order. */
+export const howToSteps = (product: HowToProduct): string[][] =>
+    [1, 2, 3].map((step) => HOW_TO_SETS[product].map((set) => `adim-${product}${set ? `-${set}` : ''}-${step}`));

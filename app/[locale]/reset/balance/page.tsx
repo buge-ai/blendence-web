@@ -2,6 +2,7 @@
 
 import React from 'react';
 import ProductLayout from '@/app/components/ProductLayout';
+import HowToSteps from '@/app/components/HowToSteps';
 import { useLanguage } from '@/lib/LanguageContext';
 import { blob } from '@/lib/blob';
 
@@ -36,6 +37,7 @@ export default function ResetBalancePage() {
                     ),
                 },
             ]}
+            howTo={<HowToSteps product="reset-balance" />}
             cleanFormulation={p.cleanFormulation.items}
         />
     );

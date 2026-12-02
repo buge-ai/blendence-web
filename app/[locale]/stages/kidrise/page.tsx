@@ -2,6 +2,7 @@
 
 import React from 'react';
 import ProductLayout from '@/app/components/ProductLayout';
+import HowToSteps from '@/app/components/HowToSteps';
 import { useLanguage } from '@/lib/LanguageContext';
 import { blob } from '@/lib/blob';
 
@@ -39,6 +40,7 @@ export default function KidRisePage() {
                     content: p.features.note.content,
                 },
             ]}
+            howTo={<HowToSteps product="kidrise" />}
             cleanFormulation={p.cleanFormulation.items}
         />
     );
