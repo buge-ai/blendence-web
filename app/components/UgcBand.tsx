@@ -122,7 +122,8 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                                         disableRemotePlayback
                                         controlsList="nodownload noremoteplayback"
                                     />
-                                    <span className="ugc-tag">{video.tag === 'ai' ? copy.tagAi : copy.tagCollab}</span>
+                                    {/* Only AI clips carry a tag (disclosure is mandatory); creator clips show none. */}
+                                    {video.tag === 'ai' && <span className="ugc-tag">{copy.tagAi}</span>}
                                     <figcaption>
                                         {ugcCaption(video).line}
                                         <span className="ugc-sep" aria-hidden="true">|</span>
