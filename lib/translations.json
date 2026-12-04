@@ -1326,6 +1326,12 @@
         "resetBalance": {
           "name": "Reset Balance",
           "note": "Besides water, it can also go into recipes such as a smoothie, yogurt or oatmeal."
+         },
+        "teenfocus": {
+          "name": "TeenFocus"
+        },
+        "resetIntense": {
+          "name": "Reset Intense"
         }
       }
     },
@@ -2703,6 +2709,12 @@
         "resetBalance": {
           "name": "Reset Balance'ı",
           "note": "Su dışında smoothie, yoğurt ya da yulaf ezmesi gibi tariflere de katılabilir."
+         },
+        "teenfocus": {
+          "name": "TeenFocus'u"
+        },
+        "resetIntense": {
+          "name": "Reset Intense'i"
         }
       }
     },

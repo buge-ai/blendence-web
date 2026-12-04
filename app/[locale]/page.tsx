@@ -28,8 +28,12 @@ export default function V2Home() {
           <VideoHero />
         </section>
 
-        {/* SECTION 2: MOMENTS — straight out of the hero, the blends as one
-            family's week. "When does this fit my life?" answered first. */}
+        {/* CREATOR LOOPS — straight out of the hero: the hero shows no product in
+            hand, so the first scroll shows real people preparing and drinking it. */}
+        <UgcBand />
+
+        {/* SECTION 2: MOMENTS — the blends as one family's week.
+            "When does this fit my life?" */}
         <MomentsCarousel />
 
         {/* WAVE DIVIDER — moments → method */}
@@ -38,9 +42,6 @@ export default function V2Home() {
         {/* SECTION 3: THE METHOD — the adaptability claim left, the
             fresh → freeze-dried → glass triptych right. */}
         <MethodSection />
-
-        {/* CREATOR LOOPS — after "what it is", before choosing a product */}
-        <UgcBand />
 
         {/* WAVE DIVIDER — manifesto region → product ranges */}
         <WaveDivider tone="brand" />

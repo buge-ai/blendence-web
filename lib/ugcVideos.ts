@@ -23,18 +23,32 @@ export type UgcVideo = {
 export const UGC_VIDEOS: UgcVideo[] = [
     { name: 'kidgrow-hazirlanis', product: 'KidGrow', line: 'stages', tag: 'collab' },
     { name: 'reset-balance-gunluk', product: 'Reset Balance', line: 'reset', tag: 'collab' },
+    { name: 'teenfocus-ders-masasi', product: 'TeenFocus', line: 'stages', tag: 'collab' },
+    { name: 'reset-intense-sabah', product: 'Reset Intense', line: 'reset', tag: 'collab' },
     { name: 'kidrise-beslenme-cantasi', product: 'KidRise', line: 'stages', tag: 'collab' },
     { name: 'reset-balance-hazirlanis', product: 'Reset Balance', line: 'reset', tag: 'collab' },
     { name: 'kidgrow-oyun', product: 'KidGrow', line: 'stages', tag: 'collab' },
 ];
 
+/** Card caption, always "<range> | <product>": "Stages | KidGrow", "Reset | Balance". */
+export const ugcCaption = (v: UgcVideo) => ({
+    line: v.line === 'stages' ? 'Stages' : 'Reset',
+    name: v.product.replace(/^Reset /, ''),
+});
+
 /* ---- Product pages: "how is it prepared?" ------------------------------------------------ */
 
-export type HowToProduct = 'kidgrow' | 'kidrise' | 'reset-balance';
+export type HowToProduct = 'kidgrow' | 'kidrise' | 'teenfocus' | 'reset-balance' | 'reset-intense';
 
 /** Key of each product in the `howTo.products` translations (name + usage note).
  *  A product without a note shows none — TeenFocus must NOT suggest milk, kefir etc. */
-export const HOW_TO_COPY_KEY = { kidgrow: 'kidgrow', kidrise: 'kidrise', 'reset-balance': 'resetBalance' } as const;
+export const HOW_TO_COPY_KEY = {
+    kidgrow: 'kidgrow',
+    kidrise: 'kidrise',
+    teenfocus: 'teenfocus',
+    'reset-balance': 'resetBalance',
+    'reset-intense': 'resetIntense',
+} as const;
 
 // Same Blob folder as the band (names are distinct). Never overwrite a file: browsers cache them for a year.
 export const HOW_TO_BASE = UGC_BASE;
@@ -46,7 +60,9 @@ export const HOW_TO_BASE = UGC_BASE;
 export const HOW_TO_SETS: Record<HowToProduct, string[]> = {
     kidgrow: ['', 'b'],
     kidrise: [''],
+    teenfocus: [''],
     'reset-balance': ['', 'b'],
+    'reset-intense': [''],
 };
 
 /** For step 1, 2, 3: the clip names to play in order. */

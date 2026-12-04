@@ -18,7 +18,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Reveal, WordReveal } from '@/lib/motion';
 import { useLanguage } from '@/lib/LanguageContext';
-import { UGC_BASE, UGC_VIDEOS, type UgcVideo } from '@/lib/ugcVideos';
+import { UGC_BASE, UGC_VIDEOS, ugcCaption, type UgcVideo } from '@/lib/ugcVideos';
 
 const SPEED_PX_PER_SEC = 45;
 const WAVE_PX = 14;
@@ -123,7 +123,11 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                                         controlsList="nodownload noremoteplayback"
                                     />
                                     <span className="ugc-tag">{video.tag === 'ai' ? copy.tagAi : copy.tagCollab}</span>
-                                    <figcaption>{video.product}</figcaption>
+                                    <figcaption>
+                                        {ugcCaption(video).line}
+                                        <span className="ugc-sep" aria-hidden="true">|</span>
+                                        {ugcCaption(video).name}
+                                    </figcaption>
                                 </figure>
                             );
                         }),
@@ -255,6 +259,11 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                     color: #fff;
                     font-size: 0.78rem;
                     font-weight: 500;
+                }
+
+                .ugc-sep {
+                    margin: 0 0.4em;
+                    opacity: 0.6;
                 }
 
                 .ugc-tag {

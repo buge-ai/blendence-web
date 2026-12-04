@@ -2,6 +2,7 @@
 
 import React from 'react';
 import ProductLayout from '@/app/components/ProductLayout';
+import HowToSteps from '@/app/components/HowToSteps';
 import { useLanguage } from '@/lib/LanguageContext';
 
 export default function ResetIntensePage() {
@@ -36,6 +37,7 @@ export default function ResetIntensePage() {
                 },
             ]}
             cleanFormulation={p.cleanFormulation.items}
+            howTo={<HowToSteps product="reset-intense" />}
         />
     );
 }
