@@ -30,6 +30,7 @@ export const UGC_VIDEOS: UgcVideo[] = [
     { name: 'reset-balance-hazirlanis', product: 'Reset Balance', line: 'reset', tag: 'collab' },
     { name: 'kidgrow-oyun', product: 'KidGrow', line: 'stages', tag: 'collab' },
     { name: 'teenfocus-ders-masasi', product: 'TeenFocus', line: 'stages', tag: 'collab' },
+    { name: 'reset-intense-keskin', product: 'Reset Intense', line: 'reset', tag: 'collab' },
 ];
 
 /** Card caption, always "<range> | <product>": "Stages | KidGrow", "Reset | Balance". */
@@ -64,7 +65,7 @@ export const HOW_TO_SETS: Record<HowToProduct, string[]> = {
     kidrise: [''],
     teenfocus: [''],
     'reset-balance': ['', 'b'],
-    'reset-intense': [''],
+    'reset-intense': ['', 'b'],
 };
 
 /** For step 1, 2, 3: the clip names to play in order. */
