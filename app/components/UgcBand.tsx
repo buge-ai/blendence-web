@@ -3,7 +3,8 @@
 /**
  * UgcBand — vertical (9:16) creator loops drifting left to right.
  *
- * The cards are display-only. Videos load when a card scrolls on screen and play
+ * The cards are display-only. Posters are fetched only when a card is about to come
+ * on screen (not with the page), videos load when a card scrolls on screen and play
  * only while visible; with reduced motion or data-saver only the posters show.
  * The drift pauses under the mouse, or while a finger rests on the band.
  *
@@ -47,6 +48,26 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
         const ro = new ResizeObserver(apply);
         ro.observe(track);
         return () => ro.disconnect();
+    }, [set.length]);
+
+    /* Posters: fetch a card's poster shortly before it comes on screen, not with the page.
+       (A `poster` attribute in the HTML would download all of them as soon as the page opens.) */
+    useEffect(() => {
+        const band = bandRef.current;
+        if (!band) return;
+        const io = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) return;
+                    const video = entry.target as HTMLVideoElement;
+                    if (video.dataset.poster) video.poster = video.dataset.poster;
+                    io.unobserve(video);
+                });
+            },
+            { rootMargin: '200px 300px' },
+        );
+        band.querySelectorAll('video').forEach((v) => io.observe(v));
+        return () => io.disconnect();
     }, [set.length]);
 
     /* Lazy-load and play only what is on screen. */
@@ -112,7 +133,7 @@ export default function UgcBand({ videos = UGC_VIDEOS }: { videos?: UgcVideo[] }
                                 >
                                     <video
                                         data-src={`${UGC_BASE}/${video.name}.mp4`}
-                                        poster={`${UGC_BASE}/${video.name}.jpg`}
+                                        data-poster={`${UGC_BASE}/${video.name}.jpg`}
                                         aria-label={`${video.product} – ${copy.videoLabel}`}
                                         preload="none"
                                         muted
