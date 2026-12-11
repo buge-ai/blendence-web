@@ -30,6 +30,7 @@ export const UGC_VIDEOS: UgcVideo[] = [
     { name: 'reset-balance-hazirlanis', product: 'Reset Balance', line: 'reset', tag: 'collab' },
     { name: 'kidgrow-oyun', product: 'KidGrow', line: 'stages', tag: 'collab' },
     { name: 'teenfocus-ders-masasi', product: 'TeenFocus', line: 'stages', tag: 'collab' },
+    { name: 'kidrise-okula-gidiyor', product: 'KidRise', line: 'stages', tag: 'collab' },
     { name: 'reset-intense-keskin', product: 'Reset Intense', line: 'reset', tag: 'collab' },
 ];
 
@@ -62,7 +63,7 @@ export const HOW_TO_BASE = UGC_BASE;
  */
 export const HOW_TO_SETS: Record<HowToProduct, string[]> = {
     kidgrow: ['', 'b', 'c'],
-    kidrise: [''],
+    kidrise: ['', 'b'],
     teenfocus: [''],
     'reset-balance': ['', 'b'],
     'reset-intense': ['', 'b'],
