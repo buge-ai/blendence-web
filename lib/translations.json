@@ -311,7 +311,7 @@
     "productPages": {
       "kidgrow": {
         "title": "KidGrow",
-        "subtitle": "A natural, no-added-sugar blend designed for the everyday needs of early childhood (ages 4–7).",
+        "subtitle": "A natural blend designed for the everyday needs of early childhood (ages 4–7).",
         "description": "",
         "tag": "Stages: 4–7",
         "features": {
@@ -336,8 +336,9 @@
         "cleanFormulation": {
           "items": [
             "Fruits inside: green grape, orange, pear, banana",
-            "No added sugar",
-            "No artificial colors or flavors"
+            "No preservatives",
+            "No added colors",
+            "No added flavors"
           ]
         }
       },
@@ -368,14 +369,15 @@
         "cleanFormulation": {
           "items": [
             "Vegetables and fruits inside: red apple, carrot, orange, lemon, banana",
-            "No added sugar",
-            "No artificial colors or flavors"
+            "No preservatives",
+            "No added colors",
+            "No added flavors"
           ]
         }
       },
       "teenfocus": {
         "title": "TeenFocus",
-        "subtitle": "A natural fruit and flaxseed blend with no added sugar, optimized for a period that combines intense school life with a physical pace (ages 13–16).",
+        "subtitle": "A natural fruit and flaxseed blend optimized for a period that combines intense school life with a physical pace (ages 13–16).",
         "description": "",
         "tag": "Stages: 13–16",
         "features": {
@@ -400,8 +402,9 @@
         "cleanFormulation": {
           "items": [
             "Fruits and seed inside: kiwi, green grape, banana, lemon, flaxseed",
-            "No added sugar",
-            "No artificial colors or flavors"
+            "No preservatives",
+            "No added colors",
+            "No added flavors"
           ]
         }
       },
@@ -1691,7 +1694,7 @@
     "productPages": {
       "kidgrow": {
         "title": "KidGrow",
-        "subtitle": "Erken çocukluk döneminin günlük ihtiyaçlarına göre tasarlanmış, ilave şeker içermeyen doğal bir karışım (4–7 yaş).",
+        "subtitle": "Erken çocukluk döneminin günlük ihtiyaçlarına göre tasarlanmış doğal bir karışım (4–7 yaş).",
         "description": "",
         "tag": "Stages: 4–7",
         "features": {
@@ -1716,8 +1719,9 @@
         "cleanFormulation": {
           "items": [
             "İçindeki meyveler: yeşil üzüm, portakal, armut, muz",
-            "Eklenmiş şeker yok",
-            "Yapay renklendirici veya aroma yok"
+            "Koruyucu içermez",
+            "Renklendirici içermez",
+            "Aroma verici içermez"
           ]
         }
       },
@@ -1748,14 +1752,15 @@
         "cleanFormulation": {
           "items": [
             "İçindeki sebze ve meyveler: kırmızı elma, havuç, portakal, limon, muz",
-            "Eklenmiş şeker yok",
-            "Yapay renklendirici veya aroma yok"
+            "Koruyucu içermez",
+            "Renklendirici içermez",
+            "Aroma verici içermez"
           ]
         }
       },
       "teenfocus": {
         "title": "TeenFocus",
-        "subtitle": "Yoğun okul hayatına ilaveten fiziksel tempoyu da barındıran bu dönem için optimize edilmiş, ilave şekersiz, doğal meyve ve keten tohumu karışımı (13–16 yaş).",
+        "subtitle": "Yoğun okul hayatına ilaveten fiziksel tempoyu da barındıran bu dönem için optimize edilmiş doğal meyve ve keten tohumu karışımı (13–16 yaş).",
         "description": "",
         "tag": "Stages: 13–16",
         "features": {
@@ -1780,8 +1785,9 @@
         "cleanFormulation": {
           "items": [
             "İçindeki meyveler ve tohum: kivi, yeşil üzüm, muz, limon, keten tohumu",
-            "Eklenmiş şeker yok",
-            "Yapay renklendirici veya aroma yok"
+            "Koruyucu içermez",
+            "Renklendirici içermez",
+            "Aroma verici içermez"
           ]
         }
       },
