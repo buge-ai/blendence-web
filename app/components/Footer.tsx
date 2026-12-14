@@ -16,8 +16,7 @@ export default function Footer() {
   const { t, language } = useLanguage();
 
   return (
-    // lang: <html> says "en", so without this CSS uppercasing turns "Şirket" into "ŞIRKET".
-    <footer className="footer-v2" lang={language}>
+    <footer className="footer-v2">
       {/* Signature wave — drawn on white, strands flow down into the petrol block. */}
       <div className="footer-wave">
         <WaveDivider tone="brand" flip />

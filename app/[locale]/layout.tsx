@@ -40,8 +40,13 @@ export default async function LocaleLayout({
 
     return (
         <LanguageProvider initialLocale={locale as Locale}>
-            {children}
-            <CookieConsent />
+            {/* The root <html> says lang="en". Without this, CSS uppercasing on
+                Turkish pages turns "i" into "I" instead of "İ". display:contents
+                keeps the wrapper out of the layout. */}
+            <div lang={locale} style={{ display: 'contents' }}>
+                {children}
+                <CookieConsent />
+            </div>
             <MetaPixel />
         </LanguageProvider>
     );
