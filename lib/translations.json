@@ -432,6 +432,7 @@
           "items": [
             "Vegetables and fruits inside: cucumber, green apple, parsley, lemon, ginger, spinach, plant fiber",
             "No added sugar",
+            "No preservatives",
             "No artificial colors or flavors"
           ]
         }
@@ -460,6 +461,7 @@
           "items": [
             "Vegetables and fruits inside: cucumber, green apple, parsley, lemon, ginger, spinach, plant fiber (in higher proportion)",
             "No added sugar",
+            "No preservatives",
             "No artificial colors or flavors"
           ]
         }
@@ -1815,6 +1817,7 @@
           "items": [
             "İçindeki sebze ve meyveler: salatalık, yeşil elma, maydanoz, limon, zencefil, ıspanak, bitkisel lif",
             "Eklenmiş şeker yok",
+            "Koruyucu içermez",
             "Yapay renklendirici veya aroma yok"
           ]
         }
@@ -1843,6 +1846,7 @@
           "items": [
             "İçindeki sebze ve meyveler: salatalık, yeşil elma, maydanoz, limon, zencefil, ıspanak, bitkisel lif (daha yüksek oranda)",
             "Eklenmiş şeker yok",
+            "Koruyucu içermez",
             "Yapay renklendirici veya aroma yok"
           ]
         }
