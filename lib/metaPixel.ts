@@ -61,6 +61,8 @@ function bootstrap() {
 /** Load (first time) or re-grant (after a revoke) the Pixel. Call only after consent. */
 export function enableMetaPixel() {
   if (typeof window === 'undefined') return;
+  // Local development must not reach Meta.
+  if (/^(localhost$|127\.|10\.|192\.168\.|\[::1\]$)/.test(window.location.hostname)) return;
   if (!bootstrapped) {
     bootstrapped = true;
     bootstrap();

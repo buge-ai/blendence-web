@@ -4,8 +4,7 @@ import Link from 'next/link';
 import {
   IconBrandInstagram,
   IconBrandLinkedin,
-  IconBrandFacebook,
-  IconArrowRight
+  IconBrandFacebook
 } from '@tabler/icons-react';
 import { useLanguage } from '@/lib/LanguageContext';
 import { blob } from '@/lib/blob';
@@ -17,7 +16,8 @@ export default function Footer() {
   const { t, language } = useLanguage();
 
   return (
-    <footer className="footer-v2">
+    // lang: <html> says "en", so without this CSS uppercasing turns "Şirket" into "ŞIRKET".
+    <footer className="footer-v2" lang={language}>
       {/* Signature wave — drawn on white, strands flow down into the petrol block. */}
       <div className="footer-wave">
         <WaveDivider tone="brand" flip />
@@ -32,7 +32,7 @@ export default function Footer() {
             className="footer-statement"
           />
 
-          {/* TOP SECTION: Brand & Newsletter */}
+          {/* TOP SECTION: Brand & links */}
           <Stagger className="footer-v2-grid">
             <StaggerItem className="footer-v2-main">
               <Link href={`/${language}`} className="footer-v2-logo">
@@ -69,17 +69,6 @@ export default function Footer() {
                 <Link href={`/${language}/about`}>{t.footer.aboutUs}</Link>
                 <Link href={`/${language}/contact`}>{t.footer.contact}</Link>
               </nav>
-            </StaggerItem>
-
-            <StaggerItem className="footer-v2-col newsletter-col">
-              <h4 className="footer-v2-heading">{t.footer.newsletter}</h4>
-              <p className="newsletter-text">{t.footer.newsletterText}</p>
-              <form className="newsletter-form" onSubmit={(e) => e.preventDefault()}>
-                <input type="email" placeholder={t.footer.emailPlaceholder} className="newsletter-input" required />
-                <button type="submit" className="newsletter-btn" aria-label="Subscribe">
-                  <IconArrowRight size={18} />
-                </button>
-              </form>
             </StaggerItem>
           </Stagger>
 
@@ -158,7 +147,7 @@ export default function Footer() {
 
                 .footer-v2-container :global(.footer-v2-grid) {
                     display: grid;
-                    grid-template-columns: 1.8fr 1fr 1fr 1fr 1.5fr;
+                    grid-template-columns: 1.8fr 1fr 1fr 1fr;
                     gap: 3rem;
                     margin-bottom: clamp(2.25rem, 4.5vw, 3.5rem);
                 }
@@ -242,66 +231,6 @@ export default function Footer() {
                     background-size: 100% 1px;
                 }
 
-                .newsletter-text {
-                    font-size: 0.9rem;
-                    color: rgba(234, 242, 243, 0.72);
-                    margin-bottom: 1.5rem;
-                    line-height: 1.55;
-                }
-
-                .newsletter-form {
-                    position: relative;
-                    display: flex;
-                }
-
-                .newsletter-input {
-                    width: 100%;
-                    background: rgba(255, 255, 255, 0.06);
-                    border: 1px solid rgba(255, 255, 255, 0.16);
-                    padding: 0.9rem 3.6rem 0.9rem 1.25rem;
-                    border-radius: var(--radius-pill);
-                    color: #fff;
-                    font-family: inherit;
-                    font-size: 0.9rem;
-                    outline: none;
-                    transition: border-color var(--dur-fast) var(--ease),
-                        background var(--dur-fast) var(--ease),
-                        box-shadow var(--dur-fast) var(--ease);
-                }
-
-                .newsletter-input::placeholder {
-                    color: rgba(234, 242, 243, 0.5);
-                }
-
-                .newsletter-input:focus {
-                    border-color: var(--turquoise);
-                    background: rgba(255, 255, 255, 0.1);
-                    box-shadow: 0 0 0 3px rgba(0, 188, 212, 0.28);
-                }
-
-                .newsletter-btn {
-                    position: absolute;
-                    right: 6px;
-                    top: 6px;
-                    bottom: 6px;
-                    width: 42px;
-                    background: #fff;
-                    color: var(--petrol);
-                    border: none;
-                    border-radius: var(--radius-pill);
-                    display: flex;
-                    align-items: center;
-                    justify-content: center;
-                    cursor: pointer;
-                    transition: transform var(--dur-fast) var(--ease),
-                        background var(--dur-fast) var(--ease);
-                }
-
-                .newsletter-btn:hover {
-                    background: var(--surface-mist);
-                    transform: scale(1.05);
-                }
-
                 .footer-v2-bottom {
                     padding-top: 2.5rem;
                     border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -366,9 +295,6 @@ export default function Footer() {
                     .footer-v2-container :global(.footer-v2-grid) {
                         grid-template-columns: 1fr 1fr;
                         gap: 3rem;
-                    }
-                    .footer-v2-container :global(.newsletter-col) {
-                        grid-column: 1 / -1;
                     }
                 }
 

@@ -62,6 +62,10 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             window.gtag = gtag;
+            // Local development must not show up as visitors in GA4.
+            if (/^(localhost$|127\\.|10\\.|192\\.168\\.|\\[::1\\]$)/.test(location.hostname)) {
+              window['ga-disable-${GA_ID}'] = true;
+            }
             var storedConsent;
             try { storedConsent = localStorage.getItem('blendence_cookie_consent'); } catch (e) {}
             var state = storedConsent === 'granted' ? 'granted' : 'denied';

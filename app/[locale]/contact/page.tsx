@@ -49,14 +49,33 @@ export default function ContactPage() {
         subject: '',
         message: ''
     });
-    const [status, setStatus] = useState<'idle' | 'success' | 'error'>('idle');
+    const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
 
-    const handleSubmit = (e: React.FormEvent) => {
+    // Web3Forms (same service as bugefoods.com) mails the message to the address
+    // the access key was created for.
+    const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
-        // For now, just show success message
-        setStatus('success');
-        setFormState({ name: '', email: '', subject: '', message: '' });
-        setTimeout(() => setStatus('idle'), 5000);
+        setStatus('sending');
+        try {
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                body: JSON.stringify({
+                    access_key: process.env.NEXT_PUBLIC_WEBFORM,
+                    from_name: 'Blendence İletişim Formu',
+                    ...formState,
+                    subject: `[Blendence] ${formState.subject}`,
+                }),
+            });
+            const result = await response.json();
+            if (!result.success) throw new Error(result.message);
+            setStatus('success');
+            setFormState({ name: '', email: '', subject: '', message: '' });
+            setTimeout(() => setStatus('idle'), 5000);
+        } catch {
+            // Keep what the visitor typed so they can retry.
+            setStatus('error');
+        }
     };
 
     return (
@@ -181,7 +200,7 @@ export default function ContactPage() {
                                         />
                                     </div>
 
-                                    <button type="submit" className="btn-primary submit-btn">
+                                    <button type="submit" className="btn-primary submit-btn" disabled={status === 'sending'}>
                                         <IconSend size={18} />
                                         {p.form.submit}
                                     </button>
