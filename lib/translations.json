@@ -161,7 +161,7 @@
       "moments": {
         "label": "A day with Blendence",
         "title": "Made for the days you actually live.",
-        "description": "From a six-year-old's breakfast to a grown-up's evening run, five blends built around one idea: real food that fits the moment.",
+        "description": "From a six-year-old's breakfast to a grown-up's evening run: blends that are each designed for their own age or pace.",
         "cards": [
           {
             "key": "kidgrow",
@@ -1546,7 +1546,7 @@
       "moments": {
         "label": "Blendence ile bir gün",
         "title": "Gerçekten yaşadığınız günler için.",
-        "description": "Altı yaşındakinin kahvaltısından bir yetişkinin akşam koşusuna, hepsi tek bir fikir etrafında tasarlanmış beş karışım: âna uyan gerçek gıda.",
+        "description": "Altı yaşındakinin kahvaltısından bir yetişkinin akşam koşusuna: her biri kendi yaşı ya da temposu için ayrı tasarlanmış karışımlar.",
         "cards": [
           {
             "key": "kidgrow",
