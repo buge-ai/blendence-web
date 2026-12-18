@@ -22,16 +22,19 @@ export type UgcVideo = {
 
 export const UGC_VIDEOS: UgcVideo[] = [
     // Order: no two clips of the same product side by side (also across the loop's wrap).
-    { name: 'kidgrow-kendi-hazirliyor', product: 'KidGrow', line: 'stages', tag: 'collab' },
+    { name: 'kidgrow-meyveli-sut', product: 'KidGrow', line: 'stages', tag: 'collab' },
     { name: 'reset-balance-gunluk', product: 'Reset Balance', line: 'reset', tag: 'collab' },
     { name: 'kidrise-beslenme-cantasi', product: 'KidRise', line: 'stages', tag: 'collab' },
     { name: 'reset-intense-sabah', product: 'Reset Intense', line: 'reset', tag: 'collab' },
+    { name: 'kidgrow-kendi-hazirliyor', product: 'KidGrow', line: 'stages', tag: 'collab' },
+    { name: 'reset-balance-ofis', product: 'Reset Balance', line: 'reset', tag: 'collab' },
+    { name: 'kidrise-kendi-hazirliyor', product: 'KidRise', line: 'stages', tag: 'collab' },
     { name: 'kidgrow-hazirlanis', product: 'KidGrow', line: 'stages', tag: 'collab' },
-    { name: 'reset-balance-hazirlanis', product: 'Reset Balance', line: 'reset', tag: 'collab' },
-    { name: 'kidgrow-oyun', product: 'KidGrow', line: 'stages', tag: 'collab' },
-    { name: 'teenfocus-ders-masasi', product: 'TeenFocus', line: 'stages', tag: 'collab' },
-    { name: 'kidrise-okula-gidiyor-2', product: 'KidRise', line: 'stages', tag: 'collab' },
     { name: 'reset-intense-keskin', product: 'Reset Intense', line: 'reset', tag: 'collab' },
+    { name: 'teenfocus-ders-masasi', product: 'TeenFocus', line: 'stages', tag: 'collab' },
+    { name: 'kidgrow-oyun', product: 'KidGrow', line: 'stages', tag: 'collab' },
+    { name: 'reset-balance-hazirlanis', product: 'Reset Balance', line: 'reset', tag: 'collab' },
+    { name: 'kidrise-okula-gidiyor-2', product: 'KidRise', line: 'stages', tag: 'collab' },
 ];
 
 /** Card caption, always "<range> | <product>": "Stages | KidGrow", "Reset | Balance". */
