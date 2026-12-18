@@ -61,14 +61,14 @@ export const HOW_TO_COPY_KEY = {
 export const HOW_TO_BASE = UGC_BASE;
 
 /**
- * Clip "sets" per product (max 3). Set '' is the first video, 'b' the second, 'c' the third.
+ * Clip "sets" per product (max 3). Set '' is the first video, then b, c, d… (KidGrow's b was replaced by d).
  * Every step plays its own list set after set, then starts over; a product with a single set simply loops.
  */
 export const HOW_TO_SETS: Record<HowToProduct, string[]> = {
-    kidgrow: ['', 'b', 'c'],
-    kidrise: ['', 'b'],
+    kidgrow: ['', 'c', 'd'],
+    kidrise: ['', 'b', 'c'],
     teenfocus: [''],
-    'reset-balance': ['', 'b'],
+    'reset-balance': ['', 'b', 'c'],
     'reset-intense': ['', 'b'],
 };
 
